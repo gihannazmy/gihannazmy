@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi there, I'm Gihan 👋
+Backend Developer focused on building scalable APIs using Node.js and PostgreSQL.
 
-<!--
-**gihannazmy/gihannazmy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🔹 I build RESTful APIs with authentication, database design, and clean architecture  
+🔹 Currently improving my backend skills and deploying real-world projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tech Stack
+* Node.js, Express
+* PostgreSQL, MongoDB
+* REST APIs, JWT Authentication
+* Python, Django
+---
+
+### 📫 Contact Me
+- Email: gihanelsayed187@gmail.com
+- LinkedIn:https://www.linkedin.com/in/gihanatef                                               
